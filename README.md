@@ -1,0 +1,1 @@
+# shorts-automation-repo.ai
